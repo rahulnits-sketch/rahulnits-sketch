@@ -1,105 +1,60 @@
-<div align="center">
+<img src="assets/hero.svg" width="100%" alt="Rahul Kumar Raj. Full-stack developer, now building with AI and machine learning. B.Tech CSE at NIT Sikkim, batch of 2029." />
 
-# Hi there, I'm Rahul! 👋
+I build web products end to end: the interface, the API, the database and the deployment. After completing my machine learning coursework, I am now putting AI inside those products.
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;React+%7C+Node.js+%7C+PostgreSQL;Passionate+about+building+scalable+apps;Turning+ideas+into+production-ready+software" alt="Typing SVG" />
-</a>
+**I am looking for an internship in full-stack development or AI/ML.** Write to me at [rkrajiit2024@gmail.com](mailto:rkrajiit2024@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/rahulkumarraj-nits29/).
 
-<p align="center">
-  <a href="#-tech-stack"><b>Tech Stack</b></a> •
-  <a href="#-featured-projects"><b>Featured Projects</b></a> •
-  <a href="#-github-metrics"><b>GitHub Stats</b></a> •
-  <a href="#-connect-with-me"><b>Connect</b></a>
-</p>
+<img src="assets/octavate.svg" width="100%" alt="Rank 3 at OCTAVATE 2026, the Tech Conclave hosted by NEST Cluster, IIT Guwahati" />
 
----
+## Sahayak, a multilingual AI assistant for Northeast India
 
-</div>
+<a href="https://github.com/rahulnits-sketch/Sahayak-NE-India-Multilingual-Assistant"><img src="assets/sahayak.svg" width="100%" alt="How Sahayak answers a question: domain router, vector search over 92 curated entries, Gemini writes the answer, and the answer is shown with its source labelled." /></a>
 
-## 👨‍💻 About Me
+People ask about healthcare, government schemes, education or rural development by voice or text, in Assamese, Nepali, Bodo or English. I built it for the OCTAVATE 2026 hackathon.
 
-- 🎓 CSE Student @ NIT Sikkim | Batch of 2029
-- 💡 Passionate **Full-Stack Developer** building responsive, performant, and user-centric web applications.
-- 🛠️ Actively working with **React, Node.js, Express, PostgreSQL**, and modern UI component systems.
-- 🚀 Exploring advanced frontend animations with **Three.js** and **Framer Motion**, and integrating payment systems like **Stripe**.
-- 🤝 Open to collaborations on exciting open-source projects and web engineering roles.
+- **Retrieval you can inspect.** Each answer can show which entries were considered and how closely they matched.
+- **Honest sourcing.** Answers are marked as coming from the curated data or from the model's general knowledge.
+- **Built to keep working.** Voice, model and search each have a fallback, and there is an offline mode.
+- **Reaches people on WhatsApp** through a Twilio webhook that uses the same pipeline.
 
----
+Node.js, Express, Gemini API, text embeddings. [See the code](https://github.com/rahulnits-sketch/Sahayak-NE-India-Multilingual-Assistant)
 
-## 🛠️ Tech Stack
+## More projects
 
-<div align="center">
+<table>
+<tr>
+<td width="36%"><a href="https://rankupcareer.vercel.app"><img src="assets/rankup.svg" width="100%" alt="Answer sheet filling in while an exam timer runs down" /></a></td>
+<td>
+<h3>RankUp Career</h3>
+GATE preparation site with timed mock tests, previous-year questions, a DSA section and progress tracking.<br/><br/>
+Next.js, React, TypeScript, Tailwind CSS, with Python scripts that build the question data<br/><br/>
+<a href="https://rankupcareer.vercel.app">Open the site</a> or <a href="https://github.com/rahulnits-sketch/rankupcarrer">see the code</a>
+</td>
+</tr>
+<tr>
+<td width="36%"><a href="https://github.com/rahulnits-sketch/nursingsathi"><img src="assets/nursesathi.svg" width="100%" alt="Heartbeat trace with a medical cross" /></a></td>
+<td>
+<h3>Nurse Sathi</h3>
+Nursing exam test series with negative marking, ranks, detailed solutions, job alerts and a full admin panel. Includes API and load tests.<br/><br/>
+React, Vite, Tailwind CSS, Node.js, Express, Docker<br/><br/>
+<a href="https://github.com/rahulnits-sketch/nursingsathi">See the code</a>
+</td>
+</tr>
+<tr>
+<td width="36%"><a href="https://github.com/rahulnits-sketch/selling-platform"><img src="assets/cars.svg" width="100%" alt="Car driving past mountains" /></a></td>
+<td>
+<h3>Car dealer platform</h3>
+Vehicle listings with search and filters, plus an admin dashboard for managing inventory and photo uploads.<br/><br/>
+React, Express, PostgreSQL, Cloudinary<br/><br/>
+<a href="https://github.com/rahulnits-sketch/selling-platform">See the code</a>
+</td>
+</tr>
+</table>
 
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
+## What I work with
 
-### Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
+<img src="assets/stack.svg" width="100%" alt="Web: JavaScript, TypeScript, React, Next.js, Tailwind CSS. Backend: Node.js, Express, PostgreSQL, REST APIs, Docker. AI: RAG, embeddings, semantic search, Gemini API. ML: Python, NumPy, pandas, scikit-learn, Matplotlib." />
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-626CD9?style=for-the-badge&logo=stripe&logoColor=white)
+## Open source
 
-</div>
-
----
-
-## 🚀 Featured Projects
-
-| Project | Tech Stack | Description | Links |
-| :--- | :--- | :--- | :---: |
-| **🚗 Car Dealer Platform** | `React` `Express` `PostgreSQL` `Stripe` `Three.js` `Cloudinary` | Full-stack vehicle marketplace featuring admin authentication, inventory CRUD management, dynamic vehicle 3D previews, Cloudinary media upload, and Stripe checkout. | [Repo](https://github.com/rahulnits-sketch/selling-platform) |
-| **💱 Real-Time Currency Converter** | `JavaScript` `HTML5` `CSS3` `Exchange Rate API` `Flag API` | Responsive currency exchange application fetching live market rates with instant conversions and dynamic country flag recognition. | [Repo](https://github.com/rahulnits-sketch/CurrencyConverter) |
-| **🛡️ SafeHaven** | `JavaScript` `HTML5` `Node.js` | Crowdsourced disaster management and emergency resource coordination platform designed to aid relief operations. | [Repo](https://github.com/rahulnits-sketch/SafeHaven) |
-| **💡 BulbControl & Web Utilities** | `HTML5` `CSS3` `JavaScript` | Interactive DOM and UI experimentation suite exploring states, animations, and responsive components. | [Repo](https://github.com/rahulnits-sketch/BulbControl) |
-
----
-
-## 📊 GitHub Metrics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=rahulnits-sketch&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Rahul's GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulnits-sketch&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rahulnits-sketch&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-## 📬 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/rahulnits-sketch">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="mailto:rkrajiit2024@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-<a href="https://linkedin.com">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<br/><br/>
-
-⭐ *Thank you for visiting my GitHub profile! Feel free to explore my repositories and star them if you find them helpful.*
-
-</div>
+I have an open pull request to Rocket.Chat's EmbeddedChat that stops underscores inside words from turning into italics in the message composer: [RocketChat/EmbeddedChat#1375](https://github.com/RocketChat/EmbeddedChat/pull/1375).
